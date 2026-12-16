@@ -33,7 +33,7 @@ a { color: inherit; text-decoration: none; }
 .hero {
   min-height: 610px; height: min(76vw, 720px); max-height: 760px; position: relative;
   display: flex; align-items: flex-end; overflow: hidden;
-  background: #8d0014 url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=2200&q=90") center 43%/cover no-repeat;
+  background: #8d0014 center 43%/cover no-repeat;
 }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #850012aa, #d0001c45 55%, #3b000a66), linear-gradient(0deg, #210004 0%, transparent 62%); }
 .hero-shade { position: absolute; inset: 0; background: #c5001a; mix-blend-mode: color; opacity: .43; }
