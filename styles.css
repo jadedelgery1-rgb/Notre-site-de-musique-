@@ -442,21 +442,21 @@ flex-shrink: 0;
 }
 
 /* Page actualité*/
-.contenu { 
+.contenuac { 
      max-width: 1200px; 
      margin: 40px auto; 
      padding: 0 15px; 
 }
-.contenu h1{
+.contenuac h1{
     text-align: center;
 }
-.banniere {
+.banniereac {
     position: relative;      /* repère pour les flèches */
     margin-top: 110px;
     padding: 0 130px;        /* place pour les flèches */
     box-sizing: border-box;
 }
-#banniere {
+#banniereac {
     display: block;
     width: 100%;
     max-width: 900px;        
@@ -465,7 +465,7 @@ flex-shrink: 0;
     margin: 0 auto;          /* centre l'image */
     border-radius: 40px;
 }
-.fleche {
+.flecheac {
     position: absolute;
     top: 50%;
     width: 55px;
@@ -474,20 +474,20 @@ flex-shrink: 0;
     background-color: rgba(0,0,0,0.4); color: white; border: 3px solid white;
 
 }
-.gauche { 
+.gaucheac { 
     left: 60px; 
 }
-.droite { 
+.droiteac { 
     right: 60px; 
 }
-.rond {
+.rondac {
     width: 100%;
     max-width: 380px;
     aspect-ratio: 1;         
     object-fit: cover;
     border-radius: 50%;
 }
-.carte-img { 
+.carteac-img { 
     margin-top: 90px;
     margin-bottom: auto;
     margin-left: auto;
@@ -495,7 +495,7 @@ flex-shrink: 0;
     width: 100%; 
     border-radius: 40px; 
 }
-.intro { 
+.introac { 
     display: flex; 
     flex-wrap: wrap; 
     justify-content: center; 
@@ -507,22 +507,22 @@ flex-shrink: 0;
      flex: 320px; 
     font-size: 20px;
 }
-.carte { 
+.carteac { 
     max-width: 400px; 
 }
 
-.album { 
+.albumac { 
     display: grid; 
     grid-template-columns: 150px 1fr; 
     gap: 30px;
     margin-top: 50px; 
 }
-.album img { 
+.albumac img { 
     width: 100%; 
     border-radius: 20px; 
 }
 
-.bouton { 
+.boutonac { 
     display: inline-block; 
     background: none; color: white; 
     font-size: 17px; font-weight: 700;
@@ -531,7 +531,7 @@ flex-shrink: 0;
     border-radius: 40px; 
 }
 
-.achat { 
+.achatac { 
     display: inline-block; 
     color: white; 
     padding: 8px 20px; 

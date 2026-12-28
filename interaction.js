@@ -6,17 +6,17 @@ $(document).ready(function () {
     var artiste = $(".artiste").eq(numero);
     $(".artiste").hide();            // on cache tout
     artiste.show();                  // on montre le bon
-    $("#banniere").attr("src", artiste.attr("data-banniere"));
-    $("#banniere").attr("alt", artiste.attr("data-nom"));
+    $("#banniereac").attr("src", artiste.attr("data-banniere"));
+    $("#banniereac").attr("alt", artiste.attr("data-nom"));
   }
 
-  $(".droite").click(function () {
+  $(".droiteac").click(function () {
     numero = numero + 1;
     if (numero == total) { numero = 0; }       // retour au début
     afficher();
   });
 
-  $(".gauche").click(function () {
+  $(".gaucheac").click(function () {
     numero = numero - 1;
     if (numero < 0) { numero = total - 1; }    // aller à la fin
     afficher();
