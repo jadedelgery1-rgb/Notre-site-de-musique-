@@ -3,26 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Baddify — actualités musicales, artistes, scoops, concerts et événements.">
-  <title>Baddify — L'actu musique</title>
+  <meta name="description" content="Baddify — actualités musicales">
+  <title>Baddify — Concerts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Baddify, accueil">Baddify</a>
+    <a class="brand" href="./index.html" aria-label="Baddify, accueil">Baddify</a>
     <nav class="main-nav" aria-label="Navigation principale">
-      <a href="actualites.html">Actualité</a>
-      <a href="concerts.html">Concert</a>
-      <a href="connexion.html">Connexion</a>
+      <a href="./actualites.html">Actualité</a>
+      <a href="./concerts.html">Concert</a>
+      <a href="./connexion.html">Connexion</a>
     </nav>
+
     <a class="profile" href="#connexion" aria-label="Mon profil">
-      <img src="" alt="">
+      <img src="./images/photo_de_profil.jpeg" alt="photo_de_profil">
     </a>
   </header>
+
   <main>
-    <section class="hero" aria-label="À la une">
-     <img src="./concert_coeur.jpg" alt="personne concert avec main en coeur">
-    </section>
+    <!-- Bannière en haut de page -->
+    <img class="banniere" src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=2200&q=90" alt="Public en concert les mains levées">
+
+    <!-- Bloc sombre arrondi qui contient toute la page -->
+    <div class="concerts">
+
+      <h1 class="titre-genre">Genre</h1>
+      <nav class="genres" aria-label="Genres musicaux">
+        <a class="button button-outline" href="#">Pop</a>
+        <a class="button button-outline" href="#">Rock</a>
+        <a class="button button-outline" href="#">Rap</a>
+        <a class="button button-outline" href="#">Soul</a>
+        <a class="button button-outline" href="#">Blues</a>
+        <a class="button button-outline" href="#">Latino</a>
+        <a class="button button-outline" href="#">Alternative</a>
+        <a class="button button-outline" href="#">Nostalgique</a>
+      </nav>
+
+      <!-- Carte concert : Sleep Token -->
+      <article class="carte">
+        <p class="date"> jj/mm/aaaa</p>
+        <p class="accroche">Achetez vos places dès maintenant !</p>
+        <img class="carte-photo" src="./images/sleeptoken.jpg" alt="Sleep Token sur scène">
+        <div class="carte-texte">
+          <p class="carte-genre">Metal</p>
+          <h2>Sleep Token</h2>
+          <p><strong>Sleep Token</strong> est un groupe britannique de metal alternatif formé à Londres en 2016. Mené par son chanteur masqué, connu sous le nom de Vessel, le groupe cultive une identité mystérieuse, mêlant musique, symbolisme et univers visuel énigmatique...</p>
+          <a class="button bouton-achat" href="#">🛒 Acheter vos places</a>
+        </div>
+      </article>
+
+      <!-- Carte concert : Bruno Mars -->
+      <article class="carte">
+        <p class="date"> jj/mm/aaaa</p>
+        <p class="accroche">Achetez vos places dès maintenant !</p>
+        <img class="carte-photo" src="./images/brunomars.jpg" alt="Bruno Mars sur scène">
+        <div class="carte-texte">
+          <p class="carte-genre">Pop</p>
+          <h2>Bruno Mars</h2>
+          <p><strong>Bruno Mars</strong>, de son vrai nom Peter Gene Hernandez, est un chanteur, auteur-compositeur et producteur américain. Il s'est imposé comme une figure incontournable de la scène musicale internationale grâce à son univers mêlant pop, funk, R&amp;B et soul...</p>
+          <a class="button bouton-achat" href="#">🛒 Acheter vos places</a>
+        </div>
+      </article>
+
+      <!-- Carte concert : PinkPantheress -->
+      <article class="carte">
+        <p class="date"> jj/mm/aaaa</p>
+        <p class="accroche">Achetez vos places dès maintenant !</p>
+        <img class="carte-photo" src="./images/pinkpantheress.jpg" alt="PinkPantheress sur scène">
+        <div class="carte-texte">
+          <p class="carte-genre">Pop</p>
+          <h2>PinkPantheress</h2>
+          <p><strong>PinkPantheress</strong>, ou Victoria Beverley Walker, est une chanteuse, auteure-compositrice et productrice britannique. Elle s'est fait connaître grâce à un univers musical original, mêlant pop, UK garage, drum and bass, jungle et sonorités électroniques...</p>
+          <a class="button bouton-achat" href="#">🛒 Acheter vos places</a>
+        </div>
+      </article>
+
+      <!-- Carte concert : Coldplay -->
+      <article class="carte">
+        <p class="date"> jj/mm/aaaa</p>
+        <p class="accroche">Achetez vos places dès maintenant !</p>
+        <img class="carte-photo" src="./images/coldplay.jpg" alt="Coldplay sur scène">
+        <div class="carte-texte">
+          <p class="carte-genre">Pop-rock</p>
+          <h2>Coldplay</h2>
+          <p><strong>Coldplay</strong> est un groupe britannique formé en 1997 à Londres. Composé de Chris Martin, Jonny Buckland, Guy Berryman et Will Champion, le groupe s'est imposé comme l'une des formations les plus populaires de la scène pop-rock internationale...</p>
+          <a class="button bouton-achat" href="#">🛒 Acheter vos places</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="connexion">
+
+    <a class="footer-brand" href="#">Baddify</a>
+
+    <nav class="footer-links">
+      <a href="./actualites.html">Actualité</a>
+      <a href="./concerts.html">Concert</a>
+      <a href="./connexion.html">Connexion</a>
+    </nav>
+
+    <nav class="footer-links">
+      <a href="#faq">FAQ</a>
+      <a href="#mentions">Mentions légales</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <nav class="socials" aria-label="Réseaux sociaux">
+      <a href="#" aria-label="TikTok"><img src="./images/tiktok_logo3.png" alt="Tiktok"></a>
+      <a href="#" aria-label="YouTube"><img src="./images/youtube_logo.png" alt="Youtube"></a>
+      <a href="#" aria-label="Instagram"><img src="./images/insta_logo.png" alt="Instagram"></a>
+    </nav>
+
+    <p class="copyright">
+      © 2026 Baddify — Tous droits réservés.
+    </p>
+  </footer>
+</body>
+</html>
