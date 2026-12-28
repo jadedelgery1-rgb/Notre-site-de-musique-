@@ -443,30 +443,104 @@ flex-shrink: 0;
 
 /* Page actualité*/
 .contenu { 
-    max-width: 900px; 
-    margin-top: 110px; 
-    margin-left : 180px;
+     max-width: 1200px; 
+     margin: 40px auto; 
+     padding: 0 15px; 
 }
-.relatif { 
-    position: relative; 
+.contenu h1{
+    text-align: center;
 }
-.carte-img { 
-    width: 100%; 
-    border-radius: 40px; 
+.banniere {
+    position: relative;      /* repère pour les flèches */
+    margin-top: 110px;
+    padding: 0 130px;        /* place pour les flèches */
+    box-sizing: border-box;
 }
-.fleche { 
-    position: absolute; 
-    top: 50%; 
-    width: 55px; 
-    height: 55px; 
+#banniere {
+    display: block;
+    width: 100%;
+    max-width: 900px;        
+    aspect-ratio: 16 / 9;    /* la hauteur suit la largeur */
+    object-fit: cover;       /* recadre sans déformer */
+    margin: 0 auto;          /* centre l'image */
+    border-radius: 40px;
+}
+.fleche {
+    position: absolute;
+    top: 50%;
+    width: 55px;
+    height: 55px;
     border-radius: 50%;
-    background-color: rgba(0,0,0,0.4); color: white; border: 3px solid white; 
+    background-color: rgba(0,0,0,0.4); color: white; border: 3px solid white;
+
 }
 .gauche { 
     left: 60px; 
 }
 .droite { 
     right: 60px; 
+}
+.rond {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 1;         
+    object-fit: cover;
+    border-radius: 50%;
+}
+.carte-img { 
+    margin-top: 90px;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%; 
+    border-radius: 40px; 
+}
+.intro { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 30px; 
+    margin: 50px; 
+}
+.introp {
+     flex: 320px; 
+    font-size: 20px;
+}
+.carte { 
+    max-width: 400px; 
+}
+
+.album { 
+    display: grid; 
+    grid-template-columns: 150px 1fr; 
+    gap: 30px;
+    margin-top: 50px; 
+}
+.album img { 
+    width: 100%; 
+    border-radius: 20px; 
+}
+
+.bouton { 
+    display: inline-block; 
+    background: none; color: white; 
+    font-size: 17px; font-weight: 700;
+    padding: 5px 20px; 
+    border: 2px solid white;
+    border-radius: 40px; 
+}
+
+.achat { 
+    display: inline-block; 
+    color: white; 
+    padding: 8px 20px; 
+    border-radius: 15px;
+    background: linear-gradient(to right, #d1afaf, #d00018); 
+}
+
+.texte-bouton{
+    flex: 320px;
 }
 
 /*Footer*/
@@ -617,7 +691,6 @@ font-size: .63rem; }
  .news-card p { 
     font-size: .75rem; 
 }
-
  .button-outline { 
     padding: 7px 11px; 
     font-size: .6rem; 
@@ -660,6 +733,16 @@ font-size: .63rem; }
  .socials { 
     grid-column: 2; 
     grid-row: 2; 
+}
+
+.fleche{
+     top: 115%; 
+    width: 40px; 
+    height: 40px; 
+}
+
+.banniere { 
+    padding: 0 10px; 
 }
 }
 
