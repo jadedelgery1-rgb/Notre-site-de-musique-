@@ -456,7 +456,7 @@ flex-shrink: 0;
     padding: 0 130px;        /* place pour les flèches */
     box-sizing: border-box;
 }
-#banniereac {
+.banniereac-img {
     display: block;
     width: 100%;
     max-width: 900px;        
@@ -473,6 +473,13 @@ flex-shrink: 0;
     border-radius: 50%;
     background-color: rgba(0,0,0,0.4); color: white; border: 3px solid white;
 
+}
+label.flecheac {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: 13.33px Arial, sans-serif;
+    user-select: none;
 }
 .gaucheac { 
     left: 60px; 
@@ -541,6 +548,24 @@ flex-shrink: 0;
 
 .texte-bouton{
     flex: 320px;
+}
+
+/*Carrousel*/
+.choixac {            /*class des boutons radio invisibles*/
+    position: fixed;  
+    top: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+.artiste { /*tous les artistes sont cachés sauf celui qui est coché */
+    display: none; 
+} 
+#artiste1:checked ~ .artiste1, /*si le bouton radio artiste1 est coché, cela affiche le bloc .artiste1 */
+#artiste2:checked ~ .artiste2,
+#artiste3:checked ~ .artiste3,
+#artiste4:checked ~ .artiste4,
+#artiste5:checked ~ .artiste5 {
+    display: block;   
 }
 
 /*Footer*/
@@ -735,13 +760,13 @@ font-size: .63rem; }
     grid-row: 2; 
 }
 
-.fleche{
+.flecheac{
      top: 115%; 
     width: 40px; 
     height: 40px; 
 }
 
-.banniere { 
+.banniereac{ 
     padding: 0 10px; 
 }
 }

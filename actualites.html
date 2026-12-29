@@ -27,22 +27,28 @@
 
 <main>
   <section class="contenuac">
-    <!-- Les flèches sont DANS la section : elles se placent par rapport à l'image -->
-     <section class="banniereac">
-      <img src="./images/banniere_sleeptoken.jpg" alt="Sleep Token" id="banniereac">
-      <button class="flecheac gaucheac" aria-label="Artiste précédent">&larr;</button>
-      <button class="flecheac droiteac" aria-label="Artiste suivant">&rarr;</button>
-    </section>
+    <!--boutons radio (option) cachés, celui qui est coché = l'artiste affiché, le précédent est donc caché-->
+    <input type="radio" name="choix-artiste" id="artiste1" class="choixac" aria-label="Artiste 1" checked autofocus> 
+    <input type="radio" name="choix-artiste" id="artiste2" class="choixac" aria-label="Artiste 2">
+    <input type="radio" name="choix-artiste" id="artiste3" class="choixac" aria-label="Artiste 3">
+    <input type="radio" name="choix-artiste" id="artiste4" class="choixac" aria-label="Artiste 4">
+    <input type="radio" name="choix-artiste" id="artiste5" class="choixac" aria-label="Artiste 5">
     
-    <!-- Artiste 1 -->
-    <article class="artiste" data-banniere="./images/banniere_sleeptoken.jpg" data-nom="Sleep Token">
+    <!--Artiste 1-->
+    <article class="artiste artiste1">
+      <!--artiste avec a sa bannière et ses flèches pour naviguer vers le suivant ou le précédent (<label>)-->
+      <section class="banniereac">
+        <img src="./images/banniere_sleeptoken.jpg" alt="Sleep Token" class="banniereac-img">
+        <label for="artiste5" class="flecheac gaucheac" title="Artiste précédent">&larr;</label><!--&larr = flèche gauche-->
+        <label for="artiste2" class="flecheac droiteac" title="Artiste suivant">&rarr;</label><!--&rarr = flèche droite-->
+      </section>
       <h1>SLEEP TOKEN</h1>
       <section class="introac">
         <p class="introp">Sleep Token est un groupe britannique qui mélange metal alternatif, metal progressif, post-metal et pop indie. Les membres restent anonymes, utilisant des masques, des robes et de la peinture corporelle pour maintenir une esthétique rituelle. Le projet tourne autour de Vessel, qui se présente comme le serviteur d'une divinité fictive nommée « Sleep ».</p>
         <img src="./images/rond_sleeptoken.jpg" alt="Image ronde Sleep Token" class="carteac rondac">
       </section>
       
-      <!-- Album 1 -->
+      <!--Album 1-->
       <section class="albumac">
         <img src="./images/sleeptoken_album1.jpg" alt="Album This Place Will Become Your Tomb">
         <section>
@@ -52,7 +58,7 @@
         </section>
       </section>
 
-      <!-- Album 2 -->
+      <!--Album 2-->
       <section class="albumac">
         <img src="./images/sleeptoken_album2.jpg" alt="Album Take Me Back To Eden">
         <section>
@@ -63,7 +69,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-       <!-- Album 3 -->
+       <!--Album 3-->
       <section class="albumac">
         <img src="./images/sleeptoken_album3.jpg" alt="Album Even in Arcadia">
         <section>
@@ -85,15 +91,21 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
       </section>
     </article>
     
-    <!-- Artiste 2 -->
-    <article class="artiste" data-banniere="./images/banniere_coldplay.jpg" data-nom="Coldplay">
+    <!--Artiste 2-->
+    <article class="artiste artiste2">
+      <!--artiste avec a sa bannière et ses flèches pour naviguer vers le suivant ou le précédent (<label>)-->
+      <section class="banniereac">
+        <img src="./images/banniere_coldplay.jpg" alt="Coldplay" class="banniereac-img">
+        <label for="artiste1" class="flecheac gaucheac" title="Artiste précédent">&larr;</label>
+        <label for="artiste3" class="flecheac droiteac" title="Artiste suivant">&rarr;</label>
+      </section>
       <h1>COLDPLAY</h1>
       <section class="introac">
         <p class="introp">Coldplay est un groupe britannique formé en 1997 à Londres. Composé de Chris Martin, Jonny Buckland, Guy Berryman et Will Champion, le groupe s'est imposé comme l'une des formations les plus populaires de la scène pop-rock internationale.</p>
         <img src="./images/rond_coldplay.jpg" alt="Image ronde Coldplay" class="carteac rondac">
       </section>
 
-      <!-- Album 1 -->
+      <!--Album 1-->
       <section class="albumac">
         <img src="./images/coldplay_album1.png" alt="Album Parachutes">
         <section>
@@ -103,7 +115,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-      <!-- Album 2 -->
+      <!--Album 2-->
       <section class="albumac">
         <img src="./images/coldplay_album2.jpg" alt="Album Moon Music">
         <section>
@@ -113,7 +125,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-       <!-- Album 3 -->
+       <!--Album 3-->
       <section class="albumac">
         <img src="./images/coldplay_album3.png" alt="Album Viva la Vida or Death and All His Friends">
         <section>
@@ -133,15 +145,21 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
       </section>
     </article>
     
-    <!-- Artiste 3 -->
-    <article class="artiste" data-banniere="./images/banniere_bigtimerush.webp" data-nom="BIG TIME RUSH">
+    <!--Artiste 3-->
+    <article class="artiste artiste3">
+      <!--artiste avec a sa bannière et ses flèches pour naviguer vers le suivant ou le précédent (<label>)-->
+      <section class="banniereac">
+        <img src="./images/banniere_bigtimerush.webp" alt="BIG TIME RUSH" class="banniereac-img">
+        <label for="artiste2" class="flecheac gaucheac" title="Artiste précédent">&larr;</label>
+        <label for="artiste4" class="flecheac droiteac" title="Artiste suivant">&rarr;</label>
+      </section>
       <h1>BIG TIME RUSH</h1>
       <section class="introac">
         <p class="introp">Big Time Rush est un boys band américain formé en 2009 à Los Angeles, en Californie, et composé de Kendall Schmidt, James Maslow, Carlos Pena, Jr. et de Logan Henderson. Le groupe s'est notamment fait connaître grâce à la série Big Time Rush diffusée sur Nickelodeon.</p>
         <img src="./images/rond_bigtimerush.jpg" alt="Image ronde Coldplay" class="carteac rondac">
       </section>
       
-      <!-- Album 1 -->
+      <!--Album 1-->
       <section class="albumac">
         <img src="./images/bigtimerush_album1.jpg" alt="Album Elevate by BTG">
         <section>
@@ -151,7 +169,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-      <!-- Album 2 -->
+      <!--Album 2-->
       <section class="albumac">
         <img src="./images/bigtimerush_album2.jpg" alt="Album 24/seven by BTG">
         <section>
@@ -161,7 +179,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-       <!-- Album 3 -->
+       <!--Album 3-->
       <section class="albumac">
         <img src="./images/bigtimerush_album3.jpg" alt="Album Another Life by BTG">
         <section>
@@ -181,15 +199,21 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
       </section>
     </article>
 
-    <!-- Artiste 4 -->
-    <article class="artiste" data-banniere="./images/banniere_pinkpantheress.jpg" data-nom="pinkpantheress">
+    <!--Artiste 4-->
+    <article class="artiste artiste4">
+      <!--artiste avec a sa bannière et ses flèches pour naviguer vers le suivant ou le précédent (<label>)-->
+      <section class="banniereac">
+        <img src="./images/banniere_pinkpantheress.jpg" alt="pinkpantheress" class="banniereac-img">
+        <label for="artiste3" class="flecheac gaucheac" title="Artiste précédent">&larr;</label>
+        <label for="artiste5" class="flecheac droiteac" title="Artiste suivant">&rarr;</label>
+      </section>
       <h1>PINKPANTHERESS</h1>
       <section class="introac">
         <p class="introp">PinkPantheress, de son vrai nom Victoria Walker, née le 19 avril 2001 à Bath, est une chanteuse britannique. Ses chansons, souvent de courte durée et comprenant des échantillons des années 1990 et 2000, couvrent un certain nombre de genres, dont la lo-fi, la drum and bass, la pop alternative et le 2-step garage.</p>
         <img src="./images/rond_pinkpantheress.jpg" alt="Image ronde pinkpantheress" class="carteac rondac">
       </section>
 
-      <!-- Album 1 -->
+      <!--Album 1-->
       <section class="albumac">
         <img src="./images/pinkpantheress_album1.jpg" alt="Album To Hell with It">
         <section>
@@ -199,7 +223,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-      <!-- Album 2 -->
+      <!--Album 2-->
       <section class="albumac">
         <img src="./images/pinkpantheress_album2.jpg" alt="Album Fancy That">
         <section>
@@ -209,7 +233,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-       <!-- Album 3 -->
+       <!--Album 3-->
       <section class="albumac">
         <img src="./images/pinkpantheress_album3.jpg" alt="Heaven Knows">
         <section>
@@ -229,15 +253,21 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
       </section>
     </article>
 
-    <!-- Artiste 5 -->
-    <article class="artiste" data-banniere="./images/banniere_brunomars.webp" data-nom="bruno mars">
+    <!--Artiste 5-->
+    <article class="artiste artiste5">
+      <!--artiste avec a sa bannière et ses flèches pour naviguer vers le suivant ou le précédent (<label>)-->
+      <section class="banniereac">
+        <img src="./images/banniere_brunomars.webp" alt="bruno mars" class="banniereac-img">
+        <label for="artiste4" class="flecheac gaucheac" title="Artiste précédent">&larr;</label>
+        <label for="artiste1" class="flecheac droiteac" title="Artiste suivant">&rarr;</label>
+      </section>
       <h1>BRUNO MARS</h1>
       <section class="introac">
         <p class="introp">Peter Hernandez, dit Bruno Mars, né le 8 octobre 1985 à Honolulu, dans l'État de Hawaï, est un auteur-compositeur-interprète, musicien, danseur-chorégraphe, directeur artistique, producteur, réalisateur, styliste et homme d’affaires américain.</p>
         <img src="./images/rond_brunomars.jpg" alt="Image ronde bruno mars" class="carteac rondac">
       </section>
 
-      <!-- Album 1 -->
+      <!--Album 1-->
       <section class="albumac">
         <img src="./images/brunomars_album1.jpg" alt="Album Doo-Wops and Hooligans">
         <section>
@@ -247,7 +277,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-      <!-- Album 2 -->
+      <!--Album 2-->
       <section class="albumac">
         <img src="./images/brunomars_album2.jpg" alt="Album Unorthodox Jukebox">
         <section>
@@ -257,7 +287,7 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
         </section>
       </section>
 
-       <!-- Album 3 -->
+       <!--Album 3-->
       <section class="albumac">
         <img src="./images/brunomars_album3.jpg" alt="24K Magic">
         <section>
@@ -295,7 +325,6 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
     <nav class="footer-links">
       <a href="./faq.html">FAQ</a>
       <a href="./mentions_legales">Mentions légales</a>
-      <a href="./contact">Contact</a>
     </nav>
 
     <nav class="socials" aria-label="Réseaux sociaux">
@@ -308,7 +337,5 @@ Bien que les premières critiques aient été mitigées, l'album a finalement re
       © 2026 Baddify — Tous droits réservés.
     </p>
   </footer>
-   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="./interaction.js"></script>
 </body>
 </html>
