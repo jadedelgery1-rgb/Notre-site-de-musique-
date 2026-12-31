@@ -774,13 +774,21 @@ font-size: .63rem; }
 }
 
 .flecheac{
-     top: 115%; 
+     top: 110%; 
     width: 40px; 
     height: 40px; 
 }
 
 .banniereac{ 
     padding: 0 10px; 
+}
+
+.gaucheac{
+    left : 1px;
+}
+
+.droiteac{
+    right : 1px;
 }
 }
 
@@ -800,6 +808,24 @@ font-size: .63rem; }
 
  .news-card p { 
     font-size: .7rem; 
+}
+
+.flecheac{
+     top: 114%; 
+    width: 32px; 
+    height: 32px; 
+}
+
+.banniereac{ 
+    padding: 0 10px; 
+}
+
+.gaucheac{
+    left : 0.5px;
+}
+
+.droiteac{
+    right : 0.5px;
 }
 }
 
