@@ -33,6 +33,10 @@ body {
 .apropos td{
     text-align: center;
 }
+.apropos a{
+    text-decoration: underline;
+    color : #e94b5e;
+}
 
 a { 
     color: inherit; 
