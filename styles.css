@@ -464,7 +464,6 @@ flex-shrink: 0;
 }
 
 
-
 /*Page à propos*/
 
 .apropos{
@@ -692,6 +691,173 @@ label.flecheac {
 .socials img { 
     width: 28px; 
 }
+
+/* PAGE PROFIL */
+
+.page-profil { 
+min-height: 100vh; 
+display: flex; 
+flex-direction: column; 
+background: var(--wine); 
+}
+
+.profil { 
+flex: 1; 
+display: flex; 
+flex-direction: column; 
+align-items: center; 
+padding: 20px 20px 90px; 
+}
+
+/* Retour au site */
+
+.retour {
+align-self: flex-end; 
+margin-right: 5vw;
+display: flex; 
+gap: 24px; 
+align-items: center;
+padding: 8px 34px; 
+border: 2px solid white; 
+border-radius: 30px;
+font-weight: 800; 
+font-size: .9rem; 
+text-transform: uppercase;
+}
+
+.retour span { 
+font-size: 1.4rem; 
+line-height: 1; 
+}
+
+.retour:hover { 
+background: white; 
+color: var(--wine); 
+}
+
+/* Profil + pdp */
+
+.profil h1 { 
+margin: 6px 0 20px; 
+font: italic 800 2.7rem var(--display); 
+letter-spacing: -.04em; 
+}
+
+.avatar { 
+width: 48px; 
+height: 48px; 
+border-radius: 50%; 
+object-fit: cover; 
+}
+
+.avatar-grand { 
+width: 86px; 
+height: 86px; 
+}
+
+/* Carte avec les informations */
+
+.carte {
+width: min(372px, 100%); 
+margin-top: 36px; 
+padding: 27px;
+background: white; 
+color: #1f1a1b; 
+border-radius: 8px;
+font: 400 .75rem "Poppins", sans-serif;
+}
+
+.carte-tete { 
+display: flex; 
+align-items: center; 
+gap: 10px; 
+padding-bottom: 12px; 
+border-bottom: 1px solid #eee; 
+}
+
+.carte-tete p { 
+margin: 0; 
+overflow-wrap: anywhere; 
+}
+
+.gris { 
+color: #777; 
+font-size: .68rem; 
+}
+
+.photo { position: relative; display: flex; }
+
+/* Colonnes */
+.modifier {
+position: absolute; 
+right: -3px; 
+bottom: -2px; 
+width: 19px; 
+height: 19px;
+display: grid; 
+place-items: center; 
+border-radius: 50%;
+background: white; 
+box-shadow: 0 1px 4px #0003; 
+cursor: pointer;
+}
+
+.modifier input { 
+position: absolute; 
+opacity: 0; 
+width: 100%; 
+height: 100%; 
+cursor: pointer; 
+}
+
+/* Croix */
+.fermer { 
+margin-left: auto; 
+align-self: flex-start; 
+font-size: 1.4rem; 
+line-height: 1; 
+}
+
+.ligne { 
+display: flex; 
+justify-content: space-between; 
+align-items: center; 
+gap: 12px; 
+height: 49px; 
+border-bottom: 1px solid #eee; 
+}
+
+.ligne input { 
+flex: 1; 
+min-width: 0; 
+border: 0; 
+background: transparent; 
+text-align: right; 
+font: inherit; 
+color: #555; 
+padding: 8px; 
+}
+
+/* Bouton Enregisstrer */
+
+.carte button {
+margin-top: 24px; 
+padding: 6px 17px; 
+border: 0; 
+border-radius: 4px;
+background: #c12828; 
+color: white; 
+font: 600 .7rem "Poppins", sans-serif; 
+cursor: pointer;
+}
+
+.carte button:hover { background: #9e1c1c; }
+
+.ligne input:focus-visible, .carte button:focus-visible, .modifier:focus-within, a:focus-visible { 
+outline: 2px solid var(--red-bright); 
+outline-offset: 2px; 
+}
+
 
 /*Footer*/
 
